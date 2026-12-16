@@ -7,7 +7,7 @@ import java.sql.SQLException;
 public class DatabaseConnection {
 
     private static final String URL =
-           "jdbc:oracle:thin:@192.168.216.128:1521:orcl";
+          jdbc:oracle:thin:@localhost:1521:orcl
 
     private static final String USER = "User";
     private static final String PASSWORD = "Password";
